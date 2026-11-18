@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare how Mercator and cylindrical equal-area maps stretch local shapes as latitude changes.">
+  <title>Projection Latitude Lab</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.mjs"></script>
+</head>
+<body>
+<main>
+  <div class="heading">
+    <div><h1>Projection Latitude Lab</h1><p>Compare how Mercator and cylindrical equal-area maps stretch local shapes as latitude changes.</p></div>
+    <a href="https://github.com/netcodermike/projection-latitude-lab">Project source ↗</a>
+  </div>
+  <div class="workspace">
+    <section class="panel stage" aria-label="Project workspace">
+      <canvas width="760" height="430" aria-label="Side-by-side Mercator and equal-area grids and local distortion shapes"></canvas>
+      <p id="reading" role="status"></p>
+    </section>
+    <section class="panel controls" aria-label="Controls">
+      <label for="latitude">Latitude<output id="latitude-value" for="latitude"></output><input id="latitude" type="range" min="-70" max="70" step="1" value="35"></label><p>Move away from the equator to see how each map changes the size and shape of a small circle.</p>
+    </section>
+  </div>
+</main>
+</body>
+</html>
