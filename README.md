@@ -16,6 +16,8 @@ The comparison assumes a spherical Earth. The cylindrical equal-area projection 
 
 ## Verify
 
+Set the dashed reference latitude independently to compare two positions on both projections. The Mercator scales diverge at the poles, so the model accepts latitudes strictly between −90° and 90°.
+
 Run the following command with Node.js 22 or newer.
 
     node --test
